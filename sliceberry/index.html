@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sliceberry: Bakery Puzzle</title>
+<meta name="description" content="Sliceberry is a cozy cake-sorting puzzle: drag plates, match slices, bake whole cakes and serve your customers.">
+<style>
+  :root { --bg: #fff7fa; --fg: #3b2a33; --muted: #7a6470; --accent: #c2386f; --card: #ffffff; --line: #f3d3e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1e1519; --fg: #f5e9ee; --muted: #c2aab5; --accent: #ff8fb8; --card: #2a1e24; --line: #4a3440; }
+  }
+  html { background: var(--bg); }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.8em; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2em; margin: 2em 0 0.4em; color: var(--accent); }
+  .muted { color: var(--muted); }
+  .card { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line);
+          border-radius: 16px; padding: 16px; text-decoration: none; color: inherit; }
+  .card img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+  .card strong { font-size: 1.15em; }
+  .hero { text-align: center; }
+  .hero img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 6px 20px rgba(194,56,111,.25); }
+  nav a { margin-right: 16px; }
+  a { color: var(--accent); }
+  footer { margin-top: 3em; color: var(--muted); font-size: 0.85em; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="Sliceberry app icon">
+    <h1>Sliceberry: Bakery Puzzle</h1>
+    <p class="muted">A cozy cake-sorting puzzle</p>
+  </div>
+
+  <p>Drag plates of cake slices onto the board. Matching slices gather together, and six of a
+  kind bake a whole cake. Serve your customers, fill the display fridge and unlock 30 different
+  cakes across endless levels.</p>
+  <p class="muted">Coming soon to the App Store.</p>
+
+  <nav><a href="support.html">Support</a><a href="privacy-policy.html">Privacy policy</a><a href="../">More games</a></nav>
+
+  <footer>&copy; 2026 Hasti Jalali</footer>
+</main>
+</body>
+</html>
