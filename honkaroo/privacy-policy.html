@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honkaroo Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Honkaroo parking puzzle: no ads, no analytics, no account. Progress stays on your device; an optional leaderboard score goes to Apple Game Center or Google Play Games.">
+<style>
+  :root { --bg: #fff7fa; --fg: #3b2a33; --muted: #7a6470; --accent: #c2386f; --card: #ffffff; --line: #f3d3e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1e1519; --fg: #f5e9ee; --muted: #c2aab5; --accent: #ff8fb8; --card: #2a1e24; --line: #4a3440; }
+  }
+  html { background: var(--bg); }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.8em; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2em; margin: 2em 0 0.4em; color: var(--accent); }
+  h3 { font-size: 1.05em; margin: 1.5em 0 0.3em; }
+  .dates { color: var(--muted); font-size: 0.9em; margin: 0 0 1.5em; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95em; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  code { font-size: 0.9em; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  footer { margin-top: 3em; color: var(--muted); font-size: 0.85em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Honkaroo Privacy Policy</h1>
+  <p class="dates">Last updated: December 31, 2026</p>
+
+  <p>Honkaroo ("the game") is a puzzle game made by Hasti Jalali, an independent developer
+  ("I", "me"). This policy explains what happens to your information when you play Honkaroo.</p>
+
+  <div class="summary">
+    <strong>The short version:</strong> Honkaroo has <strong>no ads, no in-app purchases, no
+    analytics and no account with me</strong>. I have no server, so nothing about you is ever
+    sent to me. Your progress stays on your device. <strong>One optional feature sends data off
+    your device: the endless-mode leaderboard.</strong> If you are signed in to Apple Game Center
+    or Google Play Games, your player identifier, your display name on that service and your
+    endless-mode depth go to Apple or Google &mdash; never to me. The game is fully playable
+    without ever signing in. <strong>On Android, Google's own Play Games library starts with the
+    game and contacts Google by itself</strong>, whether or not you use the leaderboard; that is
+    Google's code, governed by Google's policy, and I cannot switch it off.
+  </div>
+
+  <h2>What the game stores, and where</h2>
+  <p>Only on your own device, in the game's private per-app folder. There are up to three small
+  files:</p>
+  <table>
+    <tr><th>File</th><th>What it holds</th></tr>
+    <tr><td><code>progress.json</code></td><td>Your game progress (the fields listed below).</td></tr>
+    <tr><td><code>leaderboard_queue.json</code></td><td>The leaderboard score waiting to be sent: your best endless depth not yet confirmed sent, how many times sending has failed, and the highest depth the platform has confirmed. It is written whenever you reach a new best, <strong>whether or not you are signed in</strong>, so the score can still be sent later. It contains no name and no player identifier.</td></tr>
+    <tr><td><code>leaderboard_state.json</code></td><td>One yes/no value: whether you declined a sign-in prompt, so the game does not keep offering it. It exists only if that has ever been recorded.</td></tr>
+  </table>
+  <p>While saving a leaderboard file the game briefly writes a temporary copy beside it (a name
+  ending <code>.tmp</code>) and then replaces the file with it.</p>
+  <table>
+    <tr><th>Platform</th><th>Location</th></tr>
+    <tr><td>iOS</td><td>Inside the app's sandbox container (<code>Documents/</code>). Not exposed to the Files app or iTunes file sharing &mdash; both are switched off in the build.</td></tr>
+    <tr><td>Android</td><td>The app's private internal storage, <code>/data/data/com.hastijalali.honkaroo/files/</code>. Not on shared storage; no storage permission is requested.</td></tr>
+  </table>
+  <p>On iOS and Android, uninstalling the app deletes these files with it.</p>
+
+  <p><code>progress.json</code> contains game state only &mdash; these are the exact fields
+  written:</p>
+  <ul>
+    <li><code>highest_unlocked</code> &mdash; the highest level you have unlocked</li>
+    <li><code>best_stars</code> and <code>best_moves</code> &mdash; your best star rating and move count per level</li>
+    <li><code>endless_reached</code> &mdash; how far you have got in endless mode</li>
+    <li><code>sfx_enabled</code> &mdash; whether sound effects are on or off</li>
+    <li><code>seen_tutorials</code> &mdash; which one-time tutorial cards you have already seen</li>
+  </ul>
+  <p>It contains no name, email address, account, advertising identifier, device identifier,
+  location or anything else about you, and the same is true of the two leaderboard files. None of
+  the three is ever uploaded; they never leave your device. Deleting <code>progress.json</code>,
+  or uninstalling the game, resets your progress.</p>
+
+  <h2>The leaderboard (optional)</h2>
+  <p>Endless mode has a leaderboard ranked on <strong>depth</strong>: how far you got. It is
+  provided by the platform, not by the game &mdash; Apple's <strong>Game Center</strong> on iOS,
+  Google's <strong>Play Games Services</strong> on Android.</p>
+
+  <h3>What the game sends, and only if you are signed in</h3>
+  <ul>
+    <li><strong>A player identifier</strong> that Apple or Google assigns to your Game Center or Play Games profile.</li>
+    <li><strong>Your display name</strong> on that service (your Game Center alias, or your Play Games name).</li>
+    <li><strong>Your score</strong>: your endless-mode depth.</li>
+  </ul>
+  <p>It goes to Apple or Google, over the platform's own connection. Honkaroo has no server, so
+  nothing is sent to me and I hold no copy. What other players can see of your profile is decided
+  by Apple's or Google's service and your settings with them, not by this game. Their privacy
+  policies govern what they do with it.</p>
+  <p><strong>What the game does not ask for or receive:</strong> your email address, your real
+  name beyond the display name you chose on the platform, your location, your contacts, your
+  advertising identifier or any device identifier. The identifier is used for nothing except
+  submitting your score.</p>
+
+  <h3>It is optional</h3>
+  <ul>
+    <li>The game never requires sign-in. All 500 levels, endless mode, hints, stars, undo and
+    sound work exactly the same whether or not you are signed in.</li>
+    <li><strong>If you are not signed in, the game sends no score and no player data.</strong>
+    (On Android, Google's Play Games library still contacts Google when the game starts; that is
+    Google's library, not the game sending your data. See below.)</li>
+    <li>If you decline or dismiss the platform's sign-in prompt, you lose only the leaderboard:
+    no levels, features or difficulty change.</li>
+  </ul>
+
+  <h3>How sign-in happens, and how it differs by platform</h3>
+  <p>Game Center and Play Games are device-level sign-ins you may already have for other games.
+  Honkaroo never sees your password: signing in is between you and Apple or Google. Beyond that,
+  the two platforms behave differently.</p>
+  <ul>
+    <li><strong>Android: sign-in can happen without you doing anything.</strong> The game starts
+    Google's Play Games library every time it launches. That library, not the game, then contacts
+    Google and tries to sign you in with the Google account on your phone, without asking first.
+    This happens whether or not you ever use the leaderboard, and the game cannot switch it off.
+    If it succeeds, the game notices and submits your endless-mode depth without you tapping
+    anything. If it does not succeed, the game does not put up a sign-in screen on its own; one
+    appears only if you tap the leaderboard button. The game also makes one silent check of that
+    library each time you return to the game, but only when it already believed you were signed
+    in; it shows nothing and sends no score. Signing out of Play Games stops the game sending
+    scores; it does not stop Google's library starting with the game.</li>
+    <li><strong>iOS: the game does not start sign-in at launch.</strong> It asks Game Center
+    whether you are signed in only when it has a score to send or when you tap the leaderboard
+    button. If you are already signed in on your device, the game uses that existing sign-in and
+    can send your score without further action from you. The game never shows a Game Center
+    sign-in screen unless you tapped the leaderboard button.</li>
+  </ul>
+  <p>To stop the game submitting scores on either platform, sign out of Game Center or Play Games
+  in your device's own settings; the game keeps working.</p>
+
+  <h3>Removing your data</h3>
+  <p>The submitted score and profile data are held by Apple or Google, not by Honkaroo, and I have
+  no way to browse or edit them. To remove it, use the controls Apple or Google provide for Game
+  Center or Play Games data on your own account. Uninstalling the game removes the game's own
+  local files but does not by itself remove a score already held by the platform.</p>
+
+  <h3>What the leaderboard is not</h3>
+  <p><strong>Platform leaderboards accept whatever the game on your device reports. A determined
+  person can submit a score they did not earn, so the leaderboard is not verified, not secure, and
+  not a reliable record of who played best.</strong> Treat it as a friendly scoreboard. Making it
+  tamper-proof would need a server that plays the game itself to check results, and Honkaroo has
+  no such server and is not adding one.</p>
+
+  <h2>What the game does not do</h2>
+  <ul>
+    <li><strong>No network code of its own.</strong> The game's own code makes no web requests of
+    any kind. The only network traffic is Game Center's and Play Games' own.</li>
+    <li>No analytics, crash reporting or telemetry.</li>
+    <li>No advertising, and no ad, attribution or consent SDK.</li>
+    <li>No in-app purchases or billing code.</li>
+    <li><strong>No Honkaroo account or login.</strong> The only sign-in is the optional platform
+    one above, handled entirely by Apple or Google.</li>
+    <li>No chat, messaging, friends lists or user-generated content. The leaderboard screens are
+    the platform's.</li>
+    <li><strong>No tracking.</strong> No advertising identifier, no tracking domains, and nothing
+    collected is used to track you across other companies' apps or sites.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>iOS:</strong> no camera, microphone, photos, contacts, location or tracking
+    authorisation is requested. The build adds the Game Center capability.</li>
+    <li><strong>Android:</strong> exactly two, <code>INTERNET</code> and
+    <code>ACCESS_NETWORK_STATE</code>. Both are ordinary permissions that Android grants at
+    install time without prompting, and both are declared by the game's Play Games plugin.
+    Nothing else is requested &mdash; not vibrate, not storage, not location.</li>
+  </ul>
+
+  <h2>The game engine</h2>
+  <p>Honkaroo is built with the Godot engine. Godot itself does not send telemetry from exported
+  games. Like any Godot game it may write ordinary log files, with timestamps and engine or error
+  messages, to a <code>logs</code> folder beside <code>progress.json</code> on your device for
+  troubleshooting. These stay on your device.</p>
+
+  <h2>Children</h2>
+  <p>Honkaroo collects no information from children <em>unless a child signs in to Game Center or
+  Play Games and submits a score</em>, which sends the same three items described above to Apple
+  or Google. On Android, Play Games can sign a player in by itself, so this can happen without the
+  child choosing to. Those services have their own rules and account-age restrictions, which the
+  game does not change. While a player is not signed in, the game itself sends nothing; on
+  Android, Google's Play Games library still contacts Google when the game starts, and that is
+  covered by Google's own policies, not this note.</p>
+
+  <h2>Apple and Google</h2>
+  <p>You download Honkaroo from the Apple App Store or Google Play, and those companies handle
+  your download and device diagnostics under their own privacy policies. If you have chosen to
+  share diagnostics with the app developer, Apple and Google may give me anonymous, aggregated
+  statistics such as install counts or crash rates. These cannot identify you.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If a future version adds anything that touches the network or collects data beyond what is
+  described here, I will post the new version at this address, update the "Last updated" date, and
+  describe the change in the app's release notes. A version that collects more data will not be
+  released before the updated policy is published.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about the game, and privacy requests, can go to
+  <a href="mailto:hastii.games@gmail.com">hastii.games@gmail.com</a>.</p>
+
+  <nav><a href="./">Honkaroo</a> <a href="support.html">Support</a> <a href="../">More games</a></nav>
+
+  <footer>&copy; 2026 Hasti Jalali. Honkaroo.</footer>
+</main>
+</body>
+</html>

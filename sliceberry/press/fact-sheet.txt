@@ -1,0 +1,69 @@
+SLICEBERRY: BAKERY PUZZLE - PRESS FACT SHEET
+============================================
+
+Sort slices, bake whole cakes. A cozy cake-sorting puzzle.
+
+Developer:  Hasti Jalali (independent)
+Platform:   iPhone (Android planned)
+Release:    Out now on the App Store (2026)
+Store:      https://apps.apple.com/app/id6816558768
+Price:      Free, with ads
+Website:    https://hasti-jalali.github.io/sliceberry/
+Press kit:  https://hasti-jalali.github.io/sliceberry/press/
+Contact:    hastii.games@gmail.com
+Trailer:    Available on request
+
+SHORT DESCRIPTION
+-----------------
+Sort colorful slices into whole cakes, serve cheerful customers and unlock
+30 delicious flavors, from Strawberry to Dragon Fruit. Cozy, relaxing and
+free to play.
+
+LONG DESCRIPTION
+----------------
+Welcome to Sliceberry, the coziest little bakery puzzle!
+
+Drop plates of cake slices onto the board and watch matching slices hop from
+plate to plate. Gather six slices of the same flavor and they become a whole
+cake. Customers line up at the counter, each with a cake in mind, so bake
+what they're craving and watch them light up. Extra cakes wait in the display
+fridge until someone orders them, but don't let it fill up!
+
+It's easy to learn and hard to put down. Every plate you place is a small
+decision: where should the strawberry slices go? Can you set up a chain that
+finishes two cakes at once? Plan a few moves ahead and the board takes care
+of the rest. A short, friendly tutorial shows you the ropes.
+
+FEATURES
+--------
+- Satisfying slice-sorting: matching slices glide between neighboring plates
+  and snap together into whole cakes
+- 30 cakes to collect, including Strawberry, Matcha, Red Velvet, Taro, Galaxy,
+  Ube, Key Lime, Dragon Fruit and Butterfly Pea, each with its own frosting
+  and toppings
+- A bakery that feels alive: hand-drawn customers with their own orders, a
+  display fridge for fresh cakes, and combos that pay out bonus coins
+- New twists as you go: rainbow slices, frozen slices and locked spots
+- Boosters: a Hammer to smash a plate and a Shuffle for a fresh set of plates
+- A Recipe Book that unlocks a new flavor every couple of levels
+- Colors chosen to stay easy to tell apart, including for players with
+  color-vision differences
+- Endless levels that ramp up gently
+- No timers, no lives, no energy to wait for
+- Separate on/off switches for sound effects, music and haptics
+- Made for one-handed portrait play on iPhone
+
+MONETIZATION
+------------
+Free to play. Interstitial ads appear between levels. Rewarded ads are always
+optional (watch one to continue or earn extra coins). No in-app purchases.
+Ads need an internet connection.
+
+INCLUDED FILES
+--------------
+icon-1024.png                  App icon, 1024x1024
+logo.png                       Game logo, transparent PNG
+feature-graphic-1024x500.png   Banner art, 1024x500
+screenshots/                   Six iPhone screenshots, 1320x2868 JPEG
+
+(c) 2026 Hasti Jalali
